@@ -19,8 +19,8 @@ HTML, CSS e JavaScript puro, com rotas configuradas para a Vercel.
 ## Como rodar
 
 ```bash
-git clone https://github.com/SEU-USUARIO/ViQualidade.git
-cd ViQualidade
+git clone https://github.com/PedroH6002/VI-qualidade.git
+cd VI-qualidade
 python -m http.server 8000
 ```
 
@@ -28,5 +28,5 @@ Acesse `http://localhost:8000/pages/index.html`.
 
 ## Autor
 
-Pedro Reis
-Vinicius Vieira · [@vinioff](https://github.com/vinioff)
+Pedro Reis<br>
+Vinicius Vieira -- [@vinioff](https://github.com/vinioff)
