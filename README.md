@@ -1,8 +1,8 @@
 # Vi Qualidade
 
-Site responsivo para uma confeitaria artesanal sob encomenda. O cliente consulta o cardápio e envia o pedido pelo WhatsApp com a mensagem já pronta, sem precisar de back-end.
+Site responsivo para uma confeitaria artesanal sob encomenda que fiz em colaboração com meu colega Vinicius. O cliente consulta o cardápio e envia o pedido pelo WhatsApp com a mensagem já pronta, sem precisar de back-end.
 
-<!-- Depois de publicar, coloque o link aqui: **Site:** https://SEU-LINK.vercel.app -->
+
 
 ## Funcionalidades
 
@@ -28,4 +28,5 @@ Acesse `http://localhost:8000/pages/index.html`.
 
 ## Autor
 
-Seu Nome · [LinkedIn](https://linkedin.com/in/SEU-PERFIL)
+Pedro Reis
+Vinicius Vieira · [@vinioff](https://github.com/vinioff)
